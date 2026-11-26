@@ -2,8 +2,6 @@ sentence = input("Enter a sentence: ").lower().strip().replace(" ", "")
 
 punctuations = [",", ".", "-", "_", "!", ":", ";", "?"]
 
-
-
 fixed = ""
 for x in punctuations:
     if x in sentence:
@@ -13,7 +11,6 @@ for x in punctuations:
     
 left = 0
 right = len(sentence) - 1
-
 
 while left < right:
 

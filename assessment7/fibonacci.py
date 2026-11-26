@@ -1,13 +1,16 @@
 def fibonacci(number):
-    if number <= 0:
+    if number < 0:
         return []
 
-    if number == 1:
+    if number == 0:
         return [0]
+
+    if number == 1:
+        return [1]
 
     sequence = [0, 1]
 
-    for i in range(2, number):
+    for i in range(2, number+1):
         sequence.append(sequence[-1] + sequence[-2])
     return sequence
 
